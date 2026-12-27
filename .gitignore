@@ -2,3 +2,5 @@ fastapienv
 .env
 __pycache__/
 *.py[cod]
+chroma_db/
+repository_intelligence.db
